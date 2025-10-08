@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nevan Syah Akbar - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NEVAN SYAH AKBAR</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">
+                    <i class="fas fa-home"></i>
+                    <span>BERANDA</span>
+                </a>
+                <a href="#about" class="nav-link" data-section="about">
+                    <i class="fas fa-user"></i>
+                    <span>TENTANG</span>
+                </a>
+                <a href="#projects" class="nav-link" data-section="projects">
+                    <i class="fas fa-code"></i>
+                    <span>PROYEK</span>
+                </a>
+                <a href="#organizations" class="nav-link" data-section="organizations">
+                    <i class="fas fa-users"></i>
+                    <span>ORGANISASI</span>
+                </a>
+                <a href="#contact" class="nav-link" data-section="contact">
+                    <i class="fas fa-envelope"></i>
+                    <span>KONTAK</span>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Halo, Saya <span class="highlight">NEVAN SYAH AKBAR</span>
+                        </h1>
+                        <p class="hero-subtitle">Mahasiswa TELKOM UNIVERSITY JAKARTA</p>
+                        <p class="hero-description">
+                            Passionate developer yang fokus pada pengembangan aplikasi mobile dan web. 
+                            Saya memiliki pengalaman dalam berbagai teknologi modern dan selalu antusias 
+                            untuk belajar hal-hal baru dalam dunia teknologi.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" onclick="scrollToSection('about')">
+                                <i class="fas fa-user"></i>
+                                Jelajahi
+                            </button>
+                            <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                                <i class="fas fa-download"></i>
+                                Download CV
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-container">
+                            <img src="dist/assets/img/hero.jpeg" alt="Nevan Syah Akbar" class="profile-image">
+                            <div class="image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow">
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Tentang Saya</h2>
+                    <p class="section-subtitle">Mengenal lebih dekat tentang perjalanan dan passion saya</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-card">
+                            <h3>Background</h3>
+                            <p>
+                                Saya adalah mahasiswa Teknik Informatika di Telkom University Jakarta yang memiliki 
+                                passion besar dalam pengembangan software. Dengan pengalaman lebih dari 2 tahun dalam 
+                                programming, saya telah mengembangkan berbagai aplikasi mobile dan web.
+                            </p>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3>Visi & Misi</h3>
+                            <p>
+                                Visi saya adalah menjadi developer yang dapat menciptakan solusi teknologi yang 
+                                bermanfaat bagi masyarakat. Misi saya adalah terus belajar, berkembang, dan 
+                                berkontribusi dalam dunia teknologi melalui inovasi dan kreativitas.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-section">
+                        <h3>Keahlian & Teknologi</h3>
+                        <div class="skills-grid">
+                            <div class="skill-category">
+                                <h4><i class="fas fa-mobile-alt"></i> Mobile Development</h4>
+                                <div class="skill-items">
+                                    <span class="skill-tag">Flutter</span>
+                                    <span class="skill-tag">Dart</span>
+                                    <span class="skill-tag">React Native</span>
+                                    
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4><i class="fas fa-globe"></i> Web Development</h4>
+                                <div class="skill-items">
+                                    <span class="skill-tag">JavaScript</span>
+                                    <span class="skill-tag">React.js</span>
+                                    <span class="skill-tag">Node.js</span>
+                                    <span class="skill-tag">HTML/CSS</span>
+                                    <span class="skill-tag">TypeScript</span>
+                                    <span class="skill-tag">Laravel/PHP</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4><i class="fas fa-database"></i> Backend & Database</h4>
+                                <div class="skill-items">
+                                    <span class="skill-tag">MySQL</span>
+                                    <span class="skill-tag">Firebase</span>
+                                    <span class="skill-tag">REST API</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4><i class="fas fa-tools"></i> Tools & Others</h4>
+                                <div class="skill-items">
+                                    
+                                    <span class="skill-tag">VS Code</span>
+                                    <span class="skill-tag">Figma</span>
+                                    
+                                    <span class="skill-tag">Android Studio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Proyek</h2>
+                    <p class="section-subtitle">Koleksi proyek yang telah saya kerjakan</p>
+                </div>
+                
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">Semua</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile App</button>
+                    <button class="filter-btn" data-filter="web">Web App</button>
+                    <button class="filter-btn" data-filter="ui">UI/UX</button>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <img src="dist/assets/img/mycup.jpg" alt="KopiKu App">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('kopiku')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" onclick="openProjectModal('https://majestic-toffee-e81b34.netlify.app/')">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>MyCup - Coffee Shop App</h3>
+                            <p>Aplikasi mobile untuk pemesanan kopi dengan fitur lengkap seperti katalog produk, keranjang belanja, dan sistem pembayaran.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">TypeScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <img src="public/assets/mycup.png" alt="KopiKu App">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('kopiku')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn" onclick="openLiveDemo('https://majestic-toffee-e81b34.netlify.app/')">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>KopiKu - Coffee Shop App</h3>
+                            <p>Aplikasi mobile untuk pemesanan kopi dengan fitur lengkap seperti katalog produk, keranjang belanja, dan sistem pembayaran.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">TypeScript</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="dist/assets/img/pp.png" alt="E-Learning Platform">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('elearning')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>FertileGrow - Smart Farming App</h3>
+                            <p>Platform pembelajaran online dengan fitur video streaming, quiz interaktif, dan sistem manajemen kelas.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Task Management">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('taskmanager')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Management System</h3>
+                            <p>Sistem manajemen tugas untuk tim dengan fitur kolaborasi real-time dan tracking progress.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Express.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="ui">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400" alt="UI Design">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('uidesign')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Mobile Banking UI Design</h3>
+                            <p>Desain antarmuka untuk aplikasi mobile banking dengan fokus pada user experience dan keamanan.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">Adobe XD</span>
+                                <span class="tech-tag">Prototyping</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Weather App">
+                            <div class="project-overlay">
+                                <div class="project-actions">
+                                    <button class="action-btn" onclick="openProjectModal('weather')">
+                                        <i class="fas fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Weather Forecast App</h3>
+                            <p>Aplikasi cuaca dengan prediksi akurat, notifikasi cuaca ekstrem, dan interface yang intuitif.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Weather API</span>
+                                <span class="tech-tag">Redux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organizations Section -->
+        <section id="organizations" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Organisasi</h2>
+                    <p class="section-subtitle">Pengalaman berorganisasi dan kepemimpinan</p>
+                </div>
+                
+                <div class="organizations-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="org-card">
+                                <div class="org-header">
+                                    <div class="org-logo">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="org-info">
+                                        <h3>Himpunan Mahasiswa Teknik Informatika</h3>
+                                        <p class="org-position">Ketua Divisi IT & Media</p>
+                                        <p class="org-period">2023 - 2024</p>
+                                    </div>
+                                </div>
+                                <div class="org-description">
+                                    <p>Memimpin divisi IT & Media dalam mengembangkan sistem informasi internal dan mengelola media sosial organisasi. Berhasil meningkatkan engagement media sosial sebesar 150% dan mengimplementasikan sistem manajemen acara digital.</p>
+                                    <div class="org-achievements">
+                                        <h4>Pencapaian:</h4>
+                                        <ul>
+                                            <li>Mengembangkan website resmi HMTI dengan 1000+ pengunjung bulanan</li>
+                                            <li>Mengelola 5+ event teknologi dengan total peserta 500+ mahasiswa</li>
+                                            <li>Meningkatkan followers Instagram dari 800 menjadi 2000+</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kontak & Skills</h2>
+                    <p class="section-subtitle">Mari terhubung dan berkolaborasi</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <h3>Informasi Kontak</h3>
+                            <div class="contact-items">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Email</h4>
+                                        <p>nevan.syah@student.telkomuniversity.ac.id</p>
+                                        <a href="mailto:nevan.syah@student.telkomuniversity.ac.id" class="contact-link">Kirim Email</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-phone"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Telepon</h4>
+                                        <p>+62 812-3456-7890</p>
+                                        <a href="tel:+6281234567890" class="contact-link">Hubungi</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                    </div>
+                                    <div class="contact-details">
+                                        <h4>Lokasi</h4>
+                                        <p>Jakarta, Indonesia</p>
+                                        <a href="#" class="contact-link">Lihat Maps</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h3>Media Sosial</h3>
+                            <div class="social-grid">
+                                <a href="#" class="social-link linkedin">
+                                    <i class="fab fa-linkedin-in"></i>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="#" class="social-link github">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                                </a>
+                                <a href="#" class="social-link instagram">
+                                    <i class="fab fa-instagram"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <a href="#" class="social-link twitter">
+                                    <i class="fab fa-twitter"></i>
+                                    <span>Twitter</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-detailed">
+                        <div class="skills-card">
+                            <h3>Technical Skills</h3>
+                            <div class="skill-bars">
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>JavaScript</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="90"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>Flutter/Dart</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="85"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>React.js</span>
+                                        <span>88%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="88"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>Node.js</span>
+                                        <span>80%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="80"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>UI/UX Design</span>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="75"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="skill-bar">
+                                    <div class="skill-info">
+                                        <span>Database Management</span>
+                                        <span>82%</span>
+                                    </div>
+                                    <div class="skill-progress">
+                                        <div class="skill-fill" data-width="82"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form-card">
+                            <h3>Kirim Pesan</h3>
+                            <form class="contact-form" id="contactForm">
+                                <div class="form-group">
+                                    <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="email" name="email" placeholder="Email" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="text" id="subject" name="subject" placeholder="Subjek" required>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="message" name="message" placeholder="Pesan Anda" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Kirim Pesan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Project Title</h3>
+                <span class="close" onclick="closeProjectModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Project Image">
+                </div>
+                <div class="modal-info">
+                    <p id="modalDescription">Project description will be displayed here.</p>
+                    <div class="modal-tech" id="modalTech">
+                        <!-- Tech tags will be inserted here -->
+                    </div>
+                    <div class="modal-features" id="modalFeatures">
+                        <!-- Features will be inserted here -->
+                    </div>
+                    <div class="modal-links">
+                        <a href="#" class="btn btn-primary" id="modalLiveLink">
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+                        </a>
+                        <a href="#" class="btn btn-secondary" id="modalGithubLink">
+                            <i class="fab fa-github"></i>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Nevan Syah Akbar. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart"></i> using vanilla JavaScript</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Beranda</a>
+                    <a href="#about">Tentang</a>
+                    <a href="#projects">Proyek</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    // Ambil data dari object projects di script.js
+    const project = projects.nightshift2;
+
+
+    // Masukkan ke elemen HTML
+    document.getElementById('title').textContent = project.title;
+    document.getElementById('image').src = project.image;
+    document.getElementById('description').textContent = project.description;
+
+    const featureList = document.getElementById('features');
+    project.features.forEach(f => {
+      const li = document.createElement('li');
+      li.textContent = f;
+      featureList.appendChild(li);
+    });
+    </script>
+</body>
+</html>
